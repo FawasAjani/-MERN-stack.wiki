@@ -1,0 +1,1 @@
+The Coffee Database Application is a web-based project developed to manage and showcase coffee details, including their names, descriptions, origins, roast types, and associated images.
