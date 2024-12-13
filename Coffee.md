@@ -3,6 +3,24 @@ The Coffee Application is a web-based project developed to manage and showcase c
 
 
 # Features
- Add Coffee
+ 1. #Add Coffee
 
 Users can add new coffee entries by providing the coffee name, image URL, description, origin, and roast type.
+
+Validates input data to ensure all fields are completed.
+
+2. View Coffee List
+
+Displays a list of all coffee entries with their details.
+
+Each coffee card includes:
+
+Name
+
+Image
+
+Description
+
+Origin
+
+Roast type
