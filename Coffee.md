@@ -3,24 +3,30 @@ The Coffee Application is a web-based project developed to manage and showcase c
 
 
 # Features
- 1.# Add coffe
+1.Add coffee
 
 Users can add new coffee entries by providing the coffee name, image URL, description, origin, and roast type.
 
 Validates input data to ensure all fields are completed.
 
-2. View Coffee List
+2.Contact information
+Google Maps Integration: An embedded map, reused from a previous projectMobile-Application-2024), showcases the business location (Westmeath)for user convenience.
+Interactive Contact Form: Allows users to submit inquiries with a real-time submission status.
+Business Information: Includes opening hours, address, and contact details for easy reference.
+State Management: Tracks form input and submission status using Reacts useState
 
-Displays a list of all coffee entries with their details.
+3.Create
+REST API Integration: Sends the coffee data to the backend server via an Axios POST request.
+# Technologies Used
 
-Each coffee card includes:
+Frontend
 
-Name
+React: Component-based framework for building the user interface.
 
-Image
+React Router: For client-side routing and navigation between pages.
 
-Description
+Bootstrap: For responsive and styled components.
 
-Origin
+Axios: For making HTTP requests to the backend.
 
-Roast type
+
